@@ -1,0 +1,9 @@
+Order No;Client;E-mail;Date;Total;Internal note
+ORD-1001;  José  Almeida ;JOSE@example.com;03/11/2026;1.234,50;
+ORD-1002;Marta Nunes;marta@example.com;04/11/2026;89,90;gift
+
+ORD-1003;Café Central;contact@example;05/11/2026;45,00;
+ORD-1004;;anon@example.com;05/11/2026;12,00;
+ORD-1002;Marta Nunes;marta@example.com;04/11/2026;89,90;gift
+ORD-1005;Rui Costa;;31/02/2026;30,00;
+ORD-1006;Ana Prata;ana@example.com;06/11/2026;1,250;

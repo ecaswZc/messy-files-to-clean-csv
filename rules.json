@@ -1,0 +1,11 @@
+{
+  "dedupe_on": ["order_id"],
+  "columns": {
+    "order_id": {"aliases": ["Order No", "Ref.", "Order"], "required": true, "pattern": "ORD-\\d{4}"},
+    "customer": {"aliases": ["Client", "Customer name"], "required": true},
+    "email": {"aliases": ["E-mail", "Mail"], "case": "lower", "pattern": "[^@\\s]+@[^@\\s]+\\.[^@\\s]+"},
+    "order_date": {"aliases": ["Date", "Ordered on"], "required": true, "type": "date",
+                   "formats": ["%Y-%m-%d", "%d/%m/%Y", "%d.%m.%Y"]},
+    "amount": {"aliases": ["Total", "Value (EUR)"], "required": true, "type": "number", "min": 0}
+  }
+}
